@@ -1,0 +1,78 @@
+@import "./variables.css";
+
+@theme {
+
+  /* Semantic aliases – Light */
+  --color-border: var(--color-border-subtle);
+  --color-input: var(--color-border-subtle);
+  --color-ring: var(--color-accent-brand);
+  --color-background: var(--color-bg-base);
+  --color-foreground: var(--color-text-primary);
+
+  --color-primary: var(--color-accent-brand);
+  --color-primary-foreground: var(--color-accent-brand-contrast);
+
+  --color-secondary: var(--color-bg-subtle);
+  --color-secondary-foreground: var(--color-text-primary);
+
+  --color-destructive: var(--color-accent-danger);
+  --color-destructive-foreground: var(--color-text-inverse);
+
+  --color-muted: var(--color-bg-subtle);
+  --color-muted-foreground: var(--color-text-muted);
+
+  --color-accent: var(--color-surface-selected);
+  --color-accent-foreground: var(--color-text-primary);
+
+  --color-popover: var(--color-bg-elevated);
+  --color-popover-foreground: var(--color-text-primary);
+
+  --color-card: var(--color-bg-elevated);
+  --color-card-foreground: var(--color-text-primary);
+
+  --color-sidebar: var(--color-bg-subtle);
+  --color-sidebar-foreground: var(--color-text-primary);
+  --color-sidebar-border: var(--color-border-subtle);
+  --color-sidebar-accent: var(--color-surface-selected);
+  --color-sidebar-accent-foreground: var(--color-text-primary);
+  --color-sidebar-ring: var(--color-accent-brand);
+}
+
+@layer theme {
+    .dark {
+
+    --color-border: var(--color-border-subtle);
+    --color-input: var(--color-border-subtle);
+    --color-ring: var(--color-accent-brand);
+    --color-background: var(--color-bg-base);
+    --color-foreground: var(--color-text-primary);
+
+    --color-primary: var(--color-accent-brand);
+    --color-primary-foreground: var(--color-accent-brand-contrast);
+
+    --color-secondary: var(--color-bg-subtle);
+    --color-secondary-foreground: var(--color-text-primary);
+
+    --color-destructive: var(--color-accent-danger);
+    --color-destructive-foreground: var(--color-text-inverse);
+
+    --color-muted: var(--color-bg-subtle);
+    --color-muted-foreground: var(--color-text-muted);
+
+    --color-accent: var(--color-surface-selected);
+    --color-accent-foreground: var(--color-text-primary);
+
+    --color-popover: var(--color-bg-elevated);
+    --color-popover-foreground: var(--color-text-primary);
+
+    --color-card: var(--color-bg-elevated);
+    --color-card-foreground: var(--color-text-primary);
+
+    --color-sidebar: var(--color-bg-subtle);
+    --color-sidebar-foreground: var(--color-text-primary);
+    --color-sidebar-border: var(--color-border-subtle);
+    --color-sidebar-accent: var(--color-surface-selected);
+    --color-sidebar-accent-foreground: var(--color-text-primary);
+    --color-sidebar-ring: var(--color-accent-brand);
+    }
+}

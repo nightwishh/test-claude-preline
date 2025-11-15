@@ -1,0 +1,6 @@
+/* Language-Specific Font Overrides */
+
+:lang("ka") {
+    --font-serif: "Noto Sans Georgian", Inter, system-ui, sans-serif;
+    font-family: "Noto Sans Georgian", Inter, system-ui, sans-serif;
+}

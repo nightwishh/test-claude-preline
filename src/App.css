@@ -1,0 +1,8 @@
+/* App.css - Main application styles */
+/* Animation styles moved to StarterAnimation.css */
+  /* ONLY HSL values are allowed */
+
+
+body {
+    background-color: var(--background, hsl(0, 0%, 100%));
+}

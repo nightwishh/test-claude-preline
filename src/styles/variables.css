@@ -1,0 +1,55 @@
+:root {
+      /* Font Family */
+  --font-family-sans: "InterVariable", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* Base colors – Light */
+  /* ONLY HSL values are allowed */
+  --color-bg-base: 0 0% 100%;
+  --color-bg-subtle: 210 40% 98%;
+  --color-bg-elevated: 0 0% 100%;
+
+  --color-text-primary: 222 47% 11%;
+  --color-text-secondary: 215 25% 27%;
+  --color-text-muted: 215 16% 47%;
+  --color-text-inverse: 0 0% 100%;
+
+  --color-border-subtle: 214 32% 91%;
+  --color-border-strong: 213 27% 84%;
+
+  --color-accent-brand: 263 70% 50%;
+  --color-accent-brand-contrast: 0 0% 100%;
+  --color-accent-success: 142 76% 36%;
+  --color-accent-warning: 32 95% 44%;
+  --color-accent-danger: 0 72% 51%;
+  --color-accent-info: 200 98% 39%;
+
+  --color-surface-hover: 210 40% 96%;
+  --color-surface-active: 214 32% 91%;
+  --color-surface-selected: 226 100% 97%;
+}
+
+.dark {
+      /* ONLY HSL values are allowed */
+    --color-bg-base: 222 47% 11%;
+    --color-bg-subtle: 217 33% 17%;
+    --color-bg-elevated: 217 33% 17%;
+
+    --color-text-primary: 210 40% 98%;
+    --color-text-secondary: 213 27% 84%;
+    --color-text-muted: 215 20% 65%;
+    --color-text-inverse: 222 47% 11%;
+
+    --color-border-subtle: 215 25% 27%;
+    --color-border-strong: 215 19% 35%;
+
+    --color-accent-brand: 258 90% 66%;
+    --color-accent-brand-contrast: 0 0% 100%;
+    --color-accent-success: 142 71% 45%;
+    --color-accent-warning: 38 92% 50%;
+    --color-accent-danger: 0 84% 60%;
+    --color-accent-info: 189 94% 43%;
+
+    --color-surface-hover: 215 25% 27%;
+    --color-surface-active: 215 19% 35%;
+    --color-surface-selected: 242 47% 34%;
+
+}

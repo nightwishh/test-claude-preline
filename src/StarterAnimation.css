@@ -1,0 +1,383 @@
+/* Breathing Grid Over Rainbow Fade Animation */
+.breathing-grid-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* Rainbow background layer - optimized with bolder colors */
+.rainbow-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg,
+    #e43f4d, #2ed573, #3139da, #74df96, #e49502, #e05d71, #6490e1, #5050e3);
+  background-size: 300% 300%;
+  animation: rainbowFlow 25s ease-in-out infinite;
+}
+
+/* Optimized breathing grid using CSS patterns */
+.breathing-grid-optimized {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.6;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.4) 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.3) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 40% 80%, rgba(255,255,255,0.5) 0.8px, transparent 0.8px),
+    radial-gradient(circle at 70% 20%, rgba(255,255,255,0.3) 1.2px, transparent 1.2px),
+    radial-gradient(circle at 10% 60%, rgba(255,255,255,0.4) 1px, transparent 1px),
+    radial-gradient(circle at 90% 40%, rgba(255,255,255,0.35) 1.3px, transparent 1.3px);
+  background-size:
+    80px 80px,
+    120px 120px,
+    90px 90px,
+    100px 100px,
+    70px 70px,
+    110px 110px;
+  animation: breatheGrid 8s ease-in-out infinite;
+  mix-blend-mode: overlay;
+  filter: blur(0.3px);
+}
+
+/* Ambient overlay for extra depth */
+.ambient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(255, 255, 255, 0.05) 0%,
+    transparent 50%);
+  backdrop-filter: blur(0.5px);
+  pointer-events: none;
+}
+
+/* Thinking Core - AI consciousness with subtle activity */
+.thinking-core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(100px, 10vw, 150px);
+  height: clamp(100px, 10vw, 150px);
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(220, 230, 255, 0.8) 40%,
+    rgba(180, 210, 255, 0.6) 70%,
+    transparent 100%);
+  filter: blur(2px);
+  opacity: 1;
+  animation: thinkingPulse 5s ease-in-out infinite;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  box-shadow:
+    0 0 60px rgba(255, 255, 255, 0.6),
+    0 0 120px rgba(255, 255, 255, 0.3),
+    inset 0 0 40px rgba(255, 255, 255, 0.2);
+  z-index: 10;
+  will-change: transform, opacity;
+}
+
+/* Subtle energy ripple around the core */
+.energy-ripple {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: -15px;
+  bottom: -15px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  animation: energyWave 7s ease-in-out infinite;
+  filter: blur(1px);
+  opacity: 0.9;
+}
+
+/* Inner glow that subtly shifts */
+.inner-glow {
+  position: absolute;
+  top: 25%;
+  left: 25%;
+  right: 25%;
+  bottom: 25%;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(255, 255, 255, 0.8) 0%,
+    transparent 70%);
+  animation: innerShimmer 6s ease-in-out infinite;
+  filter: blur(1px);
+}
+
+/* Subtle halo ring around the thinking core */
+.core-halo {
+  position: absolute;
+  top: -25px;
+  left: -25px;
+  right: -25px;
+  bottom: -25px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  filter: blur(1px);
+  animation: haloBreathing 8s ease-in-out infinite;
+  opacity: 1;
+  will-change: opacity, transform;
+}
+
+/* Energy spikes around the core */
+.energy-spikes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.spike {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform-origin: 0 0;
+  animation: spikeFlicker 4s ease-in-out infinite;
+}
+
+.spike::before {
+  content: '';
+  position: absolute;
+  top: -70px;
+  left: -1.5px;
+  width: 3px;
+  height: 40px;
+  background: linear-gradient(to top,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(220, 240, 255, 0.7) 60%,
+    transparent 100%);
+  border-radius: 3px 3px 0 0;
+  filter: blur(1px);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+  animation: spikeScale 4s ease-in-out infinite;
+}
+
+.spike:nth-child(2n)::before {
+  background: linear-gradient(to top,
+    rgba(200, 220, 255, 0.9) 0%,
+    rgba(200, 220, 255, 0.6) 60%,
+    transparent 100%);
+  box-shadow: 0 0 15px rgba(200, 220, 255, 0.4);
+}
+
+.spike:nth-child(4n)::before {
+  height: 25px;
+  width: 2.5px;
+  left: -1.25px;
+  top: -65px;
+  animation-duration: 3.5s;
+}
+
+.spike:nth-child(6n)::before {
+  height: 50px;
+  width: 4px;
+  left: -2px;
+  top: -80px;
+  animation-duration: 4.5s;
+}
+
+/* Responsive scaling - Thinking Core */
+@media (max-width: 768px) {
+  .thinking-core {
+    width: 80px;
+    height: 80px;
+    filter: blur(2.5px);
+  }
+
+  .energy-ripple {
+    top: -12px;
+    left: -12px;
+    right: -12px;
+    bottom: -12px;
+  }
+
+  .core-halo {
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+  }
+  .spike::before {
+    top: -55px;
+    height: 30px;
+    width: 2px;
+  }
+
+  .spike:nth-child(6n)::before {
+    top: -65px;
+    height: 40px;
+    width: 3px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .thinking-core {
+    width: 180px;
+    height: 180px;
+    filter: blur(3.5px);
+  }
+
+  .energy-ripple {
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+  }
+
+  .core-halo {
+    top: -30px;
+    left: -30px;
+    right: -30px;
+    bottom: -30px;
+  }
+  .spike::before {
+    top: -85px;
+    height: 50px;
+    width: 4px;
+  }
+
+  .spike:nth-child(6n)::before {
+    top: -100px;
+    height: 65px;
+    width: 5px;
+  }
+}
+
+/* Simplified rainbow background animation */
+@keyframes rainbowFlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Efficient breathing animation for the grid pattern */
+@keyframes breatheGrid {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.7;
+  }
+}
+
+/* Core thinking pulse - gentle, contemplative */
+@keyframes thinkingPulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.05);
+    opacity: 1;
+  }
+}
+
+/* Subtle energy wave */
+@keyframes energyWave {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+/* Inner shimmer effect */
+@keyframes innerShimmer {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+}
+
+/* Halo breathing effect */
+@keyframes haloBreathing {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+/* Spike flickering animation - more organic */
+@keyframes spikeFlicker {
+  0%, 100% {
+    opacity: 0.1;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  40% {
+    opacity: 0.2;
+  }
+  60% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes spikeScale {
+  0%, 100% {
+    transform: scaleY(0.2) translateY(10px);
+  }
+  20% {
+    transform: scaleY(0.9) translateY(-5px);
+  }
+  40% {
+    transform: scaleY(0.3) translateY(5px);
+  }
+  60% {
+    transform: scaleY(1.1) translateY(-10px);
+  }
+  80% {
+    transform: scaleY(0.4) translateY(2px);
+  }
+}
+
+/* Fallback for browsers that don't support certain blend modes */
+@supports not (mix-blend-mode: screen) {
+  .thinking-core {
+    mix-blend-mode: normal;
+    background: radial-gradient(circle,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(220, 230, 255, 0.8) 40%,
+      rgba(180, 210, 255, 0.6) 70%,
+      transparent 100%);
+  }
+}
